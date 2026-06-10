@@ -1,0 +1,11 @@
+{
+  "rules": [
+    "Siswa wajib menjaga ketenangan di area perpustakaan.",
+    "Buku yang dipinjam wajib dikembalikan tepat waktu.",
+    "Keterlambatan pengembalian dikenakan denda sesuai aturan.",
+    "Buku yang rusak atau hilang wajib diganti.",
+    "Dilarang mencoret atau merusak buku perpustakaan.",
+    "Maksimal peminjaman sesuai ketentuan perpustakaan sekolah."
+  ],
+  "dailyFine": 1000
+}
